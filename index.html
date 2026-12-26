@@ -1,124 +1,116 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Personal Portfolio</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
     <!-- Header -->
     <header>
-        <h1>My Portfolio</h1>
-        <h2>Your Name</h2>
+        <nav class="navbar">
+            <h2 class="logo">My Portfolio.</h2>
 
-        <!-- Navigation -->
-        <nav>
-            <a href="#about">About</a> |
-            <a href="#skills">Skills</a> |
-            <a href="#contact">Contact</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </nav>
     </header>
 
-    <hr>
-
+    <!-- Home Section -->
     <main>
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+                <h1>Hello, I'm <span>Mishfa Shaikh</span></h1>
+                <h3>College Student | Aspiring Web Developer</h3>
+                <p>
+                    I am passionate about technology, creativity,
+                    and learning new skills.
+                </p>
+                <a href="#about" class="btn">Explore More</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/profile.jpg" alt="My Profile Picture">
+            </div>
+        </section>
 
         <!-- About Section -->
-        <section id="about">
-            <h2>About Me</h2>
-
-
-<img src="images/profile.jpg"
-     alt="My Profile Picture"
-     width="150">
-
-
-            <p>
-                Hello! My name is Mishfa Shaikh.
-                I am a college student interested in
-                technology and web development.
-                I enjoy learning new skills and
-                exploring new opportunities.
-            </p>
+        <section id="about" class="section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    Hello! My name is Mishfa Shaikh. I am a college
+                    student interested in technology and web development.
+                    I enjoy learning new skills, exploring new
+                    opportunities and creating websites.
+                </p>
+            </div>
         </section>
-
-        <hr>
 
         <!-- Skills Section -->
-        <section id="skills">
-            <h2>My Skills</h2>
+        <section id="skills" class="section skills-section">
+            <h2 class="section-title">My Skills</h2>
 
-            <ul>
-                <li>HTML</li>
-                <li>Basic Computer Knowledge</li>
-                <li>Communication Skills</li>
-                <li>Teamwork</li>
-                <li>Problem Solving</li>
-            </ul>
+            <div class="skills-container">
+                <div class="skill-card">HTML5</div>
+                <div class="skill-card">CSS3</div>
+                <div class="skill-card">Communication</div>
+                <div class="skill-card">Teamwork</div>
+                <div class="skill-card">Creativity</div>
+                <div class="skill-card">Problem Solving</div>
+            </div>
         </section>
-
-        <hr>
-
-
-        <!-- Social Media Links -->
-        <section id="social">
-            <h2>Connect With Me</h2>
-
-            <p>You can find me here:</p>
-
-            <a href="https://www.linkedin.com/in/mishfa-shaikh-200043457/"
-               target="_blank">LinkedIn</a>
-
-            <br><br>
-
-            <a href="https://github.com/mishfashaikh"
-               target="_blank">GitHub</a>
-
-        </section>
-
-        <hr>
-
 
         <!-- Contact Section -->
-        <section id="contact">
-            <h2>Contact Me</h2>
+        <section id="contact" class="section">
+            <h2 class="section-title">Contact Me</h2>
+            <p class="contact-intro">
+                Have a question or opportunity? Feel free to contact me!
+            </p>
 
-            
-<form action="https://api.web3forms.com/submit" method="POST">
+            <form class="contact-form"
+                  action="mailto:mishfaayaan786@gmail.com"
+                  method="post"
+                  enctype="text/plain">
 
-    <input type="hidden" name="access_key"
-           value="1fcb72af-327b-4320-90f3-2a9066dbad90">
+                <input type="text" name="name"
+                       placeholder="Your Name" required>
 
-    <label for="name">Full Name:</label><br>
-    <input type="text" id="name" name="name" required>
-    <br><br>
+                <input type="email" name="email"
+                       placeholder="Your Email" required>
 
-    <label for="email">Email Address:</label><br>
-    <input type="email" id="email" name="email" required>
-    <br><br>
+                <textarea name="message" rows="5"
+                          placeholder="Your Message" required></textarea>
 
-    <label for="message">Your Message:</label><br>
-    <textarea id="message" name="message"
-              rows="5" required></textarea>
-    <br><br>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
 
-    <button type="submit">Send Message</button>
-
-</form>
-
+            <div class="social-links">
+                <a href="https://github.com/mishfashaikh" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/Mishfa Shaikh/" target="_blank">LinkedIn</a>
+            </div>
         </section>
-
     </main>
-
-    <hr>
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Your Name. All Rights Reserved.</p>
+        <p>© 2026 Mishfa Shaikh | My Personal Portfolio</p>
     </footer>
 
 </body>
